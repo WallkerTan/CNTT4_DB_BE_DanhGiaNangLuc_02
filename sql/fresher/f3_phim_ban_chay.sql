@@ -1,9 +1,11 @@
 -- F3. Phim bán chạy (xem đề). Viết MỘT câu SELECT bên dưới, kết thúc bằng dấu ;
 SELECT m.title,
-    COALESCE(COUNT(b.id), 0) AS so_luot_dat,
-    COALESCE(SUM(b.quantity), 0) AS tong_ve
+       COUNT(b.id) AS so_luot_dat,
+       SUM(b.quantity) AS tong_ve
 FROM movies m
-LEFT JOIN showtimes s ON m.id = s.movie_id
-LEFT JOIN bookings b ON s.id = b.showtime_id AND b.status = 'CONFIRMED'
+JOIN showtimes s ON s.movie_id = m.id
+JOIN bookings b ON b.showtime_id = s.id
+WHERE b.status = 'CONFIRMED'
 GROUP BY m.id, m.title
+HAVING COUNT(b.id) >= 2
 ORDER BY tong_ve DESC, m.title ASC;

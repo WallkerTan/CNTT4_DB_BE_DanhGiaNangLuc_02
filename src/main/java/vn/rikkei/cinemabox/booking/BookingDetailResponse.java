@@ -3,7 +3,7 @@ package vn.rikkei.cinemabox.booking;
 import com.fasterxml.jackson.annotation.JsonFormat;
 import java.time.LocalDateTime;
 
-public record BookingReponse(
+public record BookingDetailResponse(
         Long id,
         String customerName,
         String movieTitle,
@@ -11,12 +11,13 @@ public record BookingReponse(
         Integer quantity,
         Long totalAmount,
         String status) {
-    public static BookingReponse from(Booking booking) {
-        return new BookingReponse(
+
+    public static BookingDetailResponse from(Booking booking) {
+        return new BookingDetailResponse(
                 booking.getId(),
-                booking.getCustomerName(),
-                booking.getMovieTitle(),
-                booking.getStartTime(),
+                booking.getCustomer().getFullName(),
+                booking.getShowtime().getMovie().getTitle(),
+                booking.getShowtime().getStartTime(),
                 booking.getQuantity(),
                 booking.getTotalAmount(),
                 booking.getStatus());
