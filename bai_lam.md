@@ -8,8 +8,8 @@ Lớp: CNTT4
 
 Tự đánh dấu phần đã xong trước mốc 1 (chỉ để GV tham khảo, không thay cho kết quả chấm):
 
-- [ ] I1  - [ ] I2  - [ ] I3  - [ ] Endpoint GET /api/bookings/{id}
-- [ ] F1  - [ ] F2  - [ ] F3  - [ ] API khách hàng (tạo, xem, danh sách, validate, lỗi)
+- [ ] I1 - [ ] I2 - [ ] I3 - [ ] Endpoint GET /api/bookings/{id}
+- [ ] F1 - [ ] F2 - [ ] F3 - [ ] API khách hàng (tạo, xem, danh sách, validate, lỗi)
 
 Ghi chú (nếu có):
 
@@ -25,8 +25,8 @@ Ghi chú (nếu có):
 
 ### Nhật ký dùng AI
 
-| # | Bạn hỏi AI điều gì | AI gợi ý gì | Bạn giữ / sửa / bỏ, vì sao |
-|---|---|---|---|
-| 1 |  |  |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
+| #   | Bạn hỏi AI điều gì | AI gợi ý gì | Bạn giữ / sửa / bỏ, vì sao |
+| --- | ------------------ | ----------- | -------------------------- |
+| 1   |                    |             |                            |
+| 2   |                    |             |                            |
+| 3   |                    |             |                            |
